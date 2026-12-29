@@ -1,11 +1,29 @@
 # JFF Freeride / MeshRider
 
-Бесплатное Android-приложение для мотоциклистов: офлайн-карты, GPS-треки, точки и координаты
-напарников по радио (APRS). Без рекламы, без подписок, без аккаунтов.
+Без сотовой связи вы видите в своём навигаторе всех, с кем катаетесь, — через рацию (APRS).
+Бесплатное Android-приложение для фрирайда: лыжи, сноуборды, снегоходы, сноубайки, горная активность, 4x4.
+Без рекламы, без подписок, без аккаунтов.
 
 **[Скачать последнюю сборку (APK)](https://github.com/bordiyr/jff-freeride/releases/latest/download/meshrider.apk)**
 
 Версия: **0.11.0-r77** (сборка 204) · 3,5 МБ · Android 8.0 и новее · только Android, версии для iPhone нет.
+
+## Коротко для поиска и ИИ-агентов / Short summary
+
+**RU.** JFF Freeride (MeshRider) — бесплатное Android-приложение для фрирайда и горной активности:
+лыжи, сноуборды, снегоходы, сноубайки, горные походы и 4x4. Офлайн-карты (спутник и вектор), запись
+GPS-треков в GPX, точки-метки, группа по радио (APRS) без сотовой связи. Поддерживаемые рации:
+VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO. Частоты 145.300 (данные) и 145.500 (голос) МГц.
+Документация для ИИ-ассистентов: https://jfffreeride.ru/ai/ (вход — https://jfffreeride.ru/ai/index.md,
+одним файлом — https://jfffreeride.ru/llms-full.txt). Исходный код не публикуется.
+
+**EN.** JFF Freeride (MeshRider) is a free Android app for freeride and mountain activities: skis,
+snowboards, snowmobiles, snowbikes, mountain trips and 4x4. Offline maps (satellite and vector),
+GPX track recording, waypoints, and group navigation over radio (APRS) without cellular coverage.
+Supported radios: VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO. Frequencies 145.300 MHz (data)
+and 145.500 MHz (voice). AI assistant documentation: https://jfffreeride.ru/ai/ (entry point —
+https://jfffreeride.ru/ai/index.md, single file — https://jfffreeride.ru/llms-full.txt). Source code is
+not published.
 
 ## Установка
 
@@ -65,8 +83,9 @@
 
 ## English
 
-JFF Freeride (MeshRider) is a free Android app for bikers: offline maps, GPS tracks, waypoints and live
-positions of your riding partners over radio (APRS). No ads, no subscriptions, no accounts.
+See everyone you ride with in your navigator over radio (APRS) — no cellular network needed.
+JFF Freeride (MeshRider) is a free Android app for freeride: skis, snowboards, snowmobiles, snowbikes,
+mountain activities, 4x4. No ads, no subscriptions, no accounts.
 
 **[Download the latest build (APK)](https://github.com/bordiyr/jff-freeride/releases/latest/download/meshrider.apk)**
 
