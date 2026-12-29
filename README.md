@@ -6,7 +6,7 @@
 
 **[Скачать последнюю сборку (APK)](https://github.com/bordiyr/jff-freeride/releases/latest/download/meshrider.apk)**
 
-Версия: **0.11.0-r77** (сборка 204) · 3,5 МБ · Android 8.0 и новее · только Android, версии для iPhone нет.
+Версия: **0.11.0-r77.1** (сборка 207) · 3,5 МБ · Android 8.0 и новее · только Android, версии для iPhone нет.
 
 ## Коротко для поиска и ИИ-агентов / Short summary
 
@@ -32,7 +32,7 @@ not published.
 3. Дальше приложение обновляется само: при запуске проверяет новую версию на сервере проекта.
 
 Исходный код не публикуется — приложение распространяется только в виде APK. Все релизы —
-во вкладке [Releases](https://github.com/bordiyr/jff-freeride/releases); тег вида `v0.11.0-r77`,
+во вкладке [Releases](https://github.com/bordiyr/jff-freeride/releases); тег вида `v0.11.0-r77.1`,
 файл `meshrider.apk` — постоянная ссылка на последнюю сборку, плюс есть версионный файл.
 
 ## Скриншоты
@@ -89,7 +89,7 @@ mountain activities, 4x4. No ads, no subscriptions, no accounts.
 
 **[Download the latest build (APK)](https://github.com/bordiyr/jff-freeride/releases/latest/download/meshrider.apk)**
 
-Version **0.11.0-r77** (build 204) · 3.5 MB · Android 8.0 or newer · Android only, no iOS version.
+Version **0.11.0-r77.1** (build 207) · 3.5 MB · Android 8.0 or newer · Android only, no iOS version.
 
 ### Installation
 
@@ -98,7 +98,7 @@ Version **0.11.0-r77** (build 204) · 3.5 MB · Android 8.0 or newer · Android 
 3. After that the app updates itself: on launch it checks for a new version on the project server.
 
 The source code is not published — the app is distributed as an APK only. All releases are in the
-[Releases](https://github.com/bordiyr/jff-freeride/releases) tab; a tag like `v0.11.0-r77`, the file
+[Releases](https://github.com/bordiyr/jff-freeride/releases) tab; a tag like `v0.11.0-r77.1`, the file
 `meshrider.apk` is a permanent link to the latest build, plus a versioned APK file.
 
 ### Features
