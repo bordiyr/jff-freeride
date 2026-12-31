@@ -6,22 +6,24 @@
 
 **[Скачать последнюю сборку (APK)](https://github.com/bordiyr/jff-freeride/releases/latest/download/meshrider.apk)**
 
-Версия: **0.11.0-r77.1** (сборка 207) · 3,5 МБ · Android 8.0 и новее · только Android, версии для iPhone нет.
+Версия: **0.11.0-r77.8** (сборка 226) · 3,5 МБ · Android 8.0 и новее · только Android, версии для iPhone нет.
 
 ## Коротко для поиска и ИИ-агентов / Short summary
 
 **RU.** JFF Freeride (MeshRider) — бесплатное Android-приложение для фрирайда и горной активности:
 лыжи, сноуборды, снегоходы, сноубайки, горные походы и 4x4. Офлайн-карты (спутник и вектор), запись
 GPS-треков в GPX, точки-метки, группа по радио (APRS) без сотовой связи. Поддерживаемые рации:
-VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO. Частоты 145.300 (данные) и 145.500 (голос) МГц.
+VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO. Частоту пользователь выбирает сам — строго
+под свою ответственность на предмет соответствия правилам и нормам в его регионе.
 Документация для ИИ-ассистентов: https://jfffreeride.ru/ai/ (вход — https://jfffreeride.ru/ai/index.md,
 одним файлом — https://jfffreeride.ru/llms-full.txt). Исходный код не публикуется.
 
 **EN.** JFF Freeride (MeshRider) is a free Android app for freeride and mountain activities: skis,
 snowboards, snowmobiles, snowbikes, mountain trips and 4x4. Offline maps (satellite and vector),
 GPX track recording, waypoints, and group navigation over radio (APRS) without cellular coverage.
-Supported radios: VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO. Frequencies 145.300 MHz (data)
-and 145.500 MHz (voice). AI assistant documentation: https://jfffreeride.ru/ai/ (entry point —
+Supported radios: VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO. The user chooses the frequency —
+strictly at their own responsibility for compliance with the rules and regulations in their region.
+AI assistant documentation: https://jfffreeride.ru/ai/ (entry point —
 https://jfffreeride.ru/ai/index.md, single file — https://jfffreeride.ru/llms-full.txt). Source code is
 not published.
 
@@ -32,7 +34,7 @@ not published.
 3. Дальше приложение обновляется само: при запуске проверяет новую версию на сервере проекта.
 
 Исходный код не публикуется — приложение распространяется только в виде APK. Все релизы —
-во вкладке [Releases](https://github.com/bordiyr/jff-freeride/releases); тег вида `v0.11.0-r77.1`,
+во вкладке [Releases](https://github.com/bordiyr/jff-freeride/releases); тег вида `v0.11.0-r77.8`,
 файл `meshrider.apk` — постоянная ссылка на последнюю сборку, плюс есть версионный файл.
 
 ## Скриншоты
@@ -50,7 +52,9 @@ not published.
 - **Треки** — запись в GPX (кнопка включается удержанием 3 секунды), папки, импорт, оптимизация, показ на карте.
 - **Точки** — метки на карте; «Отправить» передаёт точку напарникам по радио.
 - **Группа по радио** — координаты напарников и точки на карте через APRS, без сотовой связи и серверов.
-- **Обмен треками** — через открытый сервер проекта, без аккаунтов и паролей.
+- **Обмен треками** — через открытый сервер проекта, без аккаунтов и паролей (в публичной сборке загрузка
+  треков на сервер и отправка журнала временно отключены — идёт согласование с законом о персональных
+  данных; скачивание треков и локальный журнал работают).
 - **Три рации** — VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO; работают между собой.
 
 ## Рации
@@ -89,7 +93,7 @@ mountain activities, 4x4. No ads, no subscriptions, no accounts.
 
 **[Download the latest build (APK)](https://github.com/bordiyr/jff-freeride/releases/latest/download/meshrider.apk)**
 
-Version **0.11.0-r77.1** (build 207) · 3.5 MB · Android 8.0 or newer · Android only, no iOS version.
+Version **0.11.0-r77.8** (build 226) · 3.5 MB · Android 8.0 or newer · Android only, no iOS version.
 
 ### Installation
 
@@ -98,7 +102,7 @@ Version **0.11.0-r77.1** (build 207) · 3.5 MB · Android 8.0 or newer · Androi
 3. After that the app updates itself: on launch it checks for a new version on the project server.
 
 The source code is not published — the app is distributed as an APK only. All releases are in the
-[Releases](https://github.com/bordiyr/jff-freeride/releases) tab; a tag like `v0.11.0-r77.1`, the file
+[Releases](https://github.com/bordiyr/jff-freeride/releases) tab; a tag like `v0.11.0-r77.8`, the file
 `meshrider.apk` is a permanent link to the latest build, plus a versioned APK file.
 
 ### Features
@@ -109,7 +113,9 @@ The source code is not published — the app is distributed as an APK only. All 
   optimization, map display.
 - **Waypoints** — map markers; "Отправить" sends a waypoint to your partners over radio.
 - **Group over radio** — partners' positions and waypoints on the map via APRS, no cellular network needed.
-- **Track exchange** — via the project's open server, no accounts.
+- **Track exchange** — via the project's open server, no accounts (in the public build, uploading tracks
+  to the server and sending logs are temporarily disabled pending a personal-data law review; downloading
+  tracks and the on-device log work).
 - **Three radios** — VGC / Weinuo VR-N76, TIDRADIO TD-H9, Radtel RT-950 PRO; they can talk to each other.
 
 ### Supported radios
